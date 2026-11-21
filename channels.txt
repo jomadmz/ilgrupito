@@ -160,6 +160,12 @@
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
+"url": "acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+"isHost": true
+},
+{
+"name": "DAZN LaLiga 1080 ELCANO",
+"image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
 "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
 "isHost": true
 },
