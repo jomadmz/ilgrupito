@@ -608,9 +608,9 @@
 "isHost": true
 },
 {
-  "name": "Azteca 1080 ELCANO",
-  "image": "https://images.seeklogo.com/logo-png/14/1/tv-azteca-logo-png_seeklogo-143426.png",
-  "url": "acestream://a60f5da7afa6c1dfad3320f04e5170532b0dcdd4",
+  "name": "Tennis Channel 1080 ELCANO",
+  "image": "https://cdn.mos.cms.futurecdn.net/nnbWtFDt8Y9wuHdR9AJxCF.png",
+  "url": "acestream://f96f1d150f2005c5040c2c08a31d8d2483c96ebc",
   "isHost": true
 }
 ]
