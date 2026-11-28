@@ -40,13 +40,13 @@
 {
 "name": "Movistar Plus 1080 ELCANO",
 "image": "https://brandemia.org/sites/default/files/inline/images/movistar_plus-logo.jpg",
-"url": "acestream://96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7",
+"url": "acestream://d12ec6cf0d831af9f07cd20bc5028daa42570090",
 "isHost": true
 },
 {
 "name": "Movistar Plus 1080 ELCANO",
 "image": "https://brandemia.org/sites/default/files/inline/images/movistar_plus-logo.jpg",
-"url": "acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf",
+"url": "acestream://f989ef8595170b3d2214b0c674b66315b454fd34",
 "isHost": true
 },
 {
@@ -62,15 +62,27 @@
 "isHost": true
 },
 {
-"name": "M. La Liga 1080 ELCANO",
-"image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd",
+"name": "Liga TV BAR 1080 ELCANO",
+"image": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-401980.jpg",
+"url": "acestream://870b4b4d88a409d99f42f55fff09521e17eb8def",
+"isHost": true
+},
+{
+"name": "Liga TV BAR 1080 ELCANO",
+"image": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-401980.jpg",
+"url": "acestream://3c49188ac3b8fa1f6661ee49213387b1a12e0502",
 "isHost": true
 },
 {
 "name": "M. La Liga 1080 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c",
+"url": "acestream://64c18dd07556a8e11039be1f448bd73ce9be84ee",
+"isHost": true
+},
+{
+"name": "M. La Liga 1080 ELCANO",
+"image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
+"url": "acestream://ab26ca2517da28f74a3ac55c5eb956d5bf8633b4",
 "isHost": true
 },
 {
@@ -82,7 +94,7 @@
 {
 "name": "M. La Liga 1080 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+"url": "acestream://9236afc7e7ac404577aaa20698731c71ad9b33a3",
 "isHost": true
 },
 {
@@ -100,19 +112,19 @@
 {
 "name": "M. LaLiga 720 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9",
+"url": "acestream://7f418be09a42f83a17dad2e304ae02f8f11cfdc5",
 "isHost": true
 },
 {
 "name": "M. LaLiga 720 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49",
+"url": "acestream://ad1c7ab18775a1a84e240e18e812051ae37f59d5",
 "isHost": true
 },
 {
 "name": "M. LaLiga 720 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://045fd3d76dfd193437543d8104d04d868d29bb41",
+"url": "acestream://1bdc6064990aca17ed37775b185fc8696deed244",
 "isHost": true
 },
 {
@@ -124,7 +136,7 @@
 {
 "name": "M. LaLiga 2 1080 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+"url": "acestream://7d1db4129f77490b289ad582beb4dae4afacfc50",
 "isHost": true
 },
 {
@@ -166,19 +178,19 @@
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
+"url": "acestream://5518b767f76d8de58e85396f58da30effa67ca06",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+"url": "acestream://21d08c2193cd16b9fe3f1f402e5f3713336dd4b2",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
+"url": "acestream://141bb34dcaba129dede41719e4a8dd9e9d039518",
 "isHost": true
 },
 {
@@ -214,31 +226,25 @@
 {
 "name": "DAZN LaLiga 720 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://819b5627494a7830591ed7b995268315edcc7d0a",
-"isHost": true
-},
-{
-"name": "DAZN LaLiga 720 ELCANO",
-"image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://eb4975702ceadca7ed74f8707e17a9f55569dbb9",
+"url": "acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 2 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://e8b742b2d33a53f7c3c190e0cdbdcc8904eb3607",
+"url": "acestream://0e8da42adea7a2372ff06648474a2e3b5f858312",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 2 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://465075c02b7284f564911bd63d1c6f0a8d464be7",
+"url": "acestream://cb32b5a4025a03c7f65da2218cb622e5518bd959",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 2 720 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+"url": "acestream://896ab68ed1ef3c919d68e3768335deabda1adfc2",
 "isHost": true
 },
 {
