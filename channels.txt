@@ -148,7 +148,7 @@
 {
 "name": "M. LaLiga 2 720 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+"url": "acestream://f063f909e29602ae8ba8207ecb0880dcc520c8a7",
 "isHost": true
 },
 {
