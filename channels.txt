@@ -76,13 +76,13 @@
 {
 "name": "M. La Liga 1080 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://64c8942cc3a7d51ca21ae219887336cd3c43f083",
+"url": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a",
 "isHost": true
 },
 {
 "name": "M. La Liga 1080 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
-"url": "acestream://cb2d111a304bb5a1b9770e9f331148155045717d",
+"url": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291",
 "isHost": true
 },
 {
@@ -172,19 +172,19 @@
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+"url": "acestream://82944c36d42846ff234dc03c256219f2eefe59b8",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://5518b767f76d8de58e85396f58da30effa67ca06",
+"url": "acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://21d08c2193cd16b9fe3f1f402e5f3713336dd4b2",
+"url": "acestream://6164f5fed6b14e5a6509f259d72dee7570090021",
 "isHost": true
 },
 {
