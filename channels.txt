@@ -130,6 +130,12 @@
 {
 "name": "M. LaLiga 2 1080 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
+"url": "acestream://42c89fd560083de889fa3569f19a3cbd67abbf55",
+"isHost": true
+},
+{
+"name": "M. LaLiga 2 1080 ELCANO",
+"image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
 "url": "acestream://242980457bacfb9ac430557c7d7a21dbf492aa74",
 "isHost": true
 },
@@ -149,6 +155,12 @@
 "name": "M. LaLiga 2 720 ELCANO",
 "image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
 "url": "acestream://f063f909e29602ae8ba8207ecb0880dcc520c8a7",
+"isHost": true
+},
+{
+"name": "M. LaLiga 2 720 ELCANO",
+"image": "https://i.ibb.co/jVMhMQQ/Liga-Santander.jpg",
+"url": "acestream://1e5d8d31adec1ec4483d549ed0d082a3bab91499",
 "isHost": true
 },
 {
