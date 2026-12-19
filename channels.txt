@@ -184,13 +184,13 @@
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://82944c36d42846ff234dc03c256219f2eefe59b8",
+"url": "acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af",
 "isHost": true
 },
 {
 "name": "DAZN LaLiga 1080 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65",
+"url": "acestream://1ad86bb23e7059259b8fcdb68168661ffdd55bca",
 "isHost": true
 },
 {
@@ -238,7 +238,7 @@
 {
 "name": "DAZN LaLiga 720 ELCANO",
 "image": "https://i.ibb.co/d541mDr/DAZN-La-Liga.jpg",
-"url": "acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5",
+"url": "acestream://f34330d75c0c85810b604e4ee4021dd501472589",
 "isHost": true
 },
 {
